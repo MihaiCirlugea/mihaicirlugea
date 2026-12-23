@@ -1,35 +1,49 @@
 # Hi, I'm Mihai 👋
 
-Engineering student who likes to understand how things really work, from parallel algorithms and GPUs to the web apps built on top of them. I document what works, and also what doesn't work yet.
+Final-year Automation (Automatică) student who likes to understand how things really work. I build backend and web
+projects in C# and Python, and I'm learning Linux, networking and DevOps.
 
-`C#` `.NET` `ASP.NET Core` `Entity Framework` `Python` `scikit-learn` `Java` `SQL` `Git`
+`C#` `.NET` `ASP.NET Core` `Entity Framework` `Python` `FastAPI` `SQL` `Java` `Git` `Linux`
 
 ---
 
 ## 🚀 Featured projects
 
 ### 🗂️ [Virtual Manager](https://github.com/mihaicirlugea/virtual-manager-aspnet-mvc)
-A web app that groups your **tasks** and your **money** under "ecosystems" (areas of life or projects) and shows a dashboard with charts. Login and roles with ASP.NET Core Identity, CRUD for ecosystems, activities and transactions, layered architecture (controllers → services → repositories → EF Core).
-`ASP.NET Core MVC` `Identity` `EF Core` `SQLite` `Chart.js`
-*Status: working prototype. The README lists the known issues and the roadmap.*
+
+[<img src="https://raw.githubusercontent.com/mihaicirlugea/virtual-manager-aspnet-mvc/main/docs/dashboard.png" alt="Virtual Manager dashboard" width="480">](https://github.com/mihaicirlugea/virtual-manager-aspnet-mvc)
+
+A web app that groups your tasks and your money by area of life and shows them on a dashboard. Accounts and roles, private
+data for each user, a layered architecture and tests for the data separation.
+
+`ASP.NET Core MVC` `Identity` `EF Core` `SQLite` `xUnit`
+
+### 🔎 [Auto Parts Search API](https://github.com/mihaicirlugea/elastic-search)
+
+A search API for car parts: full-text search plus filters that adapt to the product type, like Elasticsearch's faceted
+search but on plain SQLite.
+
+`Python` `FastAPI` `SQLite FTS5` `pytest`
 
 ### ⚡ [K-Means: CPU vs GPU](https://github.com/mihaicirlugea/kmeans-cpu-vs-gpu-benchmark)
-A benchmark of K-Means on 100k, 1M and 5M points with scikit-learn (CPU) and RAPIDS cuML (GPU). The GPU only clearly wins at 5M points on this 2-D data, and the README explains why my first measurements were misleading (cold start, mixed hardware, single runs) and how I plan to fix them.
-`Python` `scikit-learn` `RAPIDS cuML` `Google Colab`
-*Status: work in progress.*
+
+A benchmark of K-Means on up to 5 million points with scikit-learn and RAPIDS cuML. The README explains why my first
+measurements were misleading and what I changed. *Work in progress.*
+
+`Python` `scikit-learn` `RAPIDS cuML`
 
 ---
 
-## 🧩 Also
+## 🧩 Small scripts
 
-- [Leet-Code-Solution](https://github.com/mihaicirlugea/Leet-Code-Solution): LeetCode solutions in Java, organised by difficulty.
-
----
+- [Disposable email checker](https://github.com/mihaicirlugea/basic-OSINT-domain-scanner): is this email domain a throwaway one?
+- [Real estate price checker](https://github.com/mihaicirlugea/RE-anomaly-detector): flags listings far from the average price per m².
+- [News headline signal](https://github.com/mihaicirlugea/market-sentiment-detector): looks for panic and greed words in financial news.
 
 ## 🔧 Currently learning
 
-- Linux CLI and networking (Cisco networking basics, TryHackMe Pre-Security)
-- Home lab: a network-wide ad blocker and firewall on a Raspberry Pi / thin client
+- Linux and networking: OverTheWire Bandit, Network+, TryHackMe. Notes in my [learning log](https://github.com/mihaicirlugea/learning-log) (in Romanian).
+- A home server on an old laptop running Ubuntu.
 
 ## 🎬 Off-grid
 
@@ -37,4 +51,4 @@ Old cinema (big Hitchcock fan), ancient history (the Trojan War is my favourite 
 
 ---
 
-**How I work:** I write down the bugs and limits of my projects instead of hiding them. Every repo has a *Known issues* section.
+**How I work:** I write down the bugs and limits of my projects instead of hiding them. Every project has a *Known issues* section.
