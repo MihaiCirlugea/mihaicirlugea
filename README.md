@@ -1,51 +1,35 @@
-# Hi, I'm Mihai 👋
+<p align="center">
+  <img src="./assets/terminal.svg" width="880" alt="Terminal-style profile card. Mihai Cirlugea, final-year Automation student. Builds backend and web projects with C#, Python, SQL and Java. Learning Linux, networking and DevOps.">
+</p>
 
-Final-year Automation (Automatică) student who likes to understand how things really work. I build backend and web
-projects in C# and Python, and I'm learning Linux, networking and DevOps.
+Hi, I'm **Mihai** 👋 Final-year Automation (Automatică) student. I build backend and web projects in C# and Python, and
+I'm learning Linux, networking and DevOps.
 
-`C#` `.NET` `ASP.NET Core` `Entity Framework` `Python` `FastAPI` `SQL` `Java` `Git` `Linux`
+## `~/projects`
 
----
+| Project | What it does | Stack |
+| :-- | :-- | :-- |
+| 🗂️ **[Virtual Manager](https://github.com/MihaiCirlugea/virtual-manager-aspnet-mvc)** | Groups your tasks and your money by area of life and shows them on a dashboard. Accounts and roles, private data for each user, and tests for the data separation. | `ASP.NET Core MVC` `Identity` `EF Core` `SQLite` `xUnit` |
+| 🔎 **[Auto Parts Search API](https://github.com/MihaiCirlugea/elastic-search)** | Full-text search for car parts, with filters that adapt to the product type. Like Elasticsearch's faceted search, but on plain SQLite. | `Python` `FastAPI` `SQLite FTS5` `pytest` |
+| ⚡ **[K-Means: CPU vs GPU](https://github.com/MihaiCirlugea/kmeans-cpu-vs-gpu-benchmark)** | Benchmarks K-Means on up to 5 million points. The README explains why my first measurements were misleading and what I changed. *Work in progress.* | `Python` `scikit-learn` `RAPIDS cuML` |
 
-## 🚀 Featured projects
+<p align="center">
+  <a href="https://github.com/MihaiCirlugea/virtual-manager-aspnet-mvc"><img src="https://raw.githubusercontent.com/MihaiCirlugea/virtual-manager-aspnet-mvc/main/docs/dashboard.png" alt="Virtual Manager dashboard with balance, active tasks and monthly spending" width="640"></a>
+  <br><sub>Virtual Manager: the live dashboard</sub>
+</p>
 
-### 🗂️ [Virtual Manager](https://github.com/mihaicirlugea/virtual-manager-aspnet-mvc)
+## `~/scripts`
 
-[<img src="https://raw.githubusercontent.com/mihaicirlugea/virtual-manager-aspnet-mvc/main/docs/dashboard.png" alt="Virtual Manager dashboard" width="480">](https://github.com/mihaicirlugea/virtual-manager-aspnet-mvc)
+- **[Disposable email checker](https://github.com/MihaiCirlugea/basic-OSINT-domain-scanner)**: is this email domain a throwaway one?
+- **[Real estate price checker](https://github.com/MihaiCirlugea/RE-anomaly-detector)**: flags listings far from the average price per m².
+- **[News headline signal](https://github.com/MihaiCirlugea/market-sentiment-detector)**: looks for panic and greed words in financial news.
 
-A web app that groups your tasks and your money by area of life and shows them on a dashboard. Accounts and roles, private
-data for each user, a layered architecture and tests for the data separation.
+## `~/learning`
 
-`ASP.NET Core MVC` `Identity` `EF Core` `SQLite` `xUnit`
+- **Linux and networking:** OverTheWire Bandit, Network+, TryHackMe. Notes in my [learning log](https://github.com/MihaiCirlugea/learning-log) (in Romanian).
+- **Homelab:** a home server on an old laptop running Ubuntu.
 
-### 🔎 [Auto Parts Search API](https://github.com/mihaicirlugea/elastic-search)
-
-A search API for car parts: full-text search plus filters that adapt to the product type, like Elasticsearch's faceted
-search but on plain SQLite.
-
-`Python` `FastAPI` `SQLite FTS5` `pytest`
-
-### ⚡ [K-Means: CPU vs GPU](https://github.com/mihaicirlugea/kmeans-cpu-vs-gpu-benchmark)
-
-A benchmark of K-Means on up to 5 million points with scikit-learn and RAPIDS cuML. The README explains why my first
-measurements were misleading and what I changed. *Work in progress.*
-
-`Python` `scikit-learn` `RAPIDS cuML`
-
----
-
-## 🧩 Small scripts
-
-- [Disposable email checker](https://github.com/mihaicirlugea/basic-OSINT-domain-scanner): is this email domain a throwaway one?
-- [Real estate price checker](https://github.com/mihaicirlugea/RE-anomaly-detector): flags listings far from the average price per m².
-- [News headline signal](https://github.com/mihaicirlugea/market-sentiment-detector): looks for panic and greed words in financial news.
-
-## 🔧 Currently learning
-
-- Linux and networking: OverTheWire Bandit, Network+, TryHackMe. Notes in my [learning log](https://github.com/mihaicirlugea/learning-log) (in Romanian).
-- A home server on an old laptop running Ubuntu.
-
-## 🎬 Off-grid
+## `~/off-grid`
 
 Old cinema (big Hitchcock fan), ancient history (the Trojan War is my favourite story), economics and personal finance.
 
